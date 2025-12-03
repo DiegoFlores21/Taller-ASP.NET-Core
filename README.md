@@ -1,42 +1,31 @@
 # Taller-ASP.NET_Gonzalez Flores Juan Diego
 
-Este proyecto corresponde a un taller práctico desarrollado con **ASP.NET**, cuyo objetivo es aprender y aplicar los fundamentos del desarrollo web con .NET, incluyendo la estructura MVC, controladores, vistas, modelos, endpoints y conexión con bases de datos.
 
-## Descripción del Proyecto
+Este repositorio contiene el proyecto desarrollado como parte del taller y webinar "Uso de ASP.NET Core".  
+El objetivo es demostrar el uso del patrón **Modelo–Vista–Controlador (MVC)**, la autenticación de usuarios y la gestión de listas de tareas personalizadas usando ASP.NET Core.
 
-El proyecto **Taller-ASP.NET** consiste en la construcción de una aplicación web donde se integran conceptos esenciales de ASP.NET Core. Está orientado al aprendizaje, por lo que la estructura y el código buscan ser claros, escalables y fáciles de entender para quienes están comenzando con el framework.
+## Descripción del proyecto
 
-## Características Principales
+El proyecto implementa una aplicación web funcional desarrollada con **ASP.NET Core MVC**, en la cual cada usuario puede autenticarse y gestionar su propia lista de tareas.  
+Incluye operaciones CRUD completas, filtrado y organización por prioridad u orden.
 
-El proyecto incluye lo siguiente:
+## Características principales
 
-1. Estructura basada en el patrón **Modelo–Vista–Controlador (MVC)**.
-2. Implementación de **controladores** con acciones GET y POST.
-3. Creación de **vistas dinámicas** usando Razor Pages.
-4. Manejo de **modelos** y validaciones.
-5. Uso de **Entity Framework Core** (si aplica) para la gestión de datos.
-6. Diseño modular y fácil de extender para ejercicios adicionales.
+- Aplicación web construida con ASP.NET Core MVC.
+- Autenticación de usuarios.
+- Cada usuario cuenta con su propia lista de tareas personalizada.
+- Funcionalidades CRUD:
+  - Crear tareas.
+  - Leer y visualizar tareas.
+  - Actualizar tareas.
+  - Eliminar tareas.
+- Filtrado por prioridad u orden para organizar las tareas.
+- Proyecto listo para ejecutarse localmente mediante .NET.
 
-## Tecnologías Utilizadas
+---
 
-- ASP.NET Core  
-- C#  
-- Entity Framework Core (opcional según tu implementación)  
-- SQL Server o SQLite  
-- HTML, CSS y Razor  
-- Git / GitHub  
+## Instrucciones para ejecutar el proyecto
 
-## Requisitos Previos
-
-Para ejecutar el proyecto necesitas tener instalado:
-
-- SDK de .NET 6 o superior  
-- Visual Studio o Visual Studio Code  
-- SQL Server o SQLite  
-
-
-
-
-
+### 1. Clonar el repositorio
 ```bash
-git clone https://github.com/tu-usuario/Taller-ASP.NET.git
+git clone https://github.com/usuario/Taller-ASP.NET.git
